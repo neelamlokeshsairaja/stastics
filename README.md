@@ -1,6 +1,6 @@
 # Statistics for Data Analytics Using Python
 
-## 1. Project Overview
+## 1. Overview
 
 This repository contains practical implementations and learning materials related to **Statistics and Probability for Data Analytics using Python**.
 
@@ -8,7 +8,7 @@ The main objective of this project is to understand statistical concepts, perfor
 
 The project includes theoretical explanations, Python programming exercises, statistical calculations, probability problems, and practical examples based on student performance and sampling scenarios.
 
-## 2. Project Objectives
+## 2. Objectives
 
 - Understand the fundamentals of statistics and probability.
 - Differentiate between population and sample.
